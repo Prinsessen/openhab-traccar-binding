@@ -166,7 +166,7 @@ If you have been running an earlier build with webhooks enabled, assume your
 ## Resources
 
 - **Download JAR (v1.3.2):** [org.openhab.binding.traccar-1.3.2.jar](https://github.com/Prinsessen/openhab-traccar-binding/releases/download/v1.3.2/org.openhab.binding.traccar-1.3.2.jar)
-- **For openHAB 5.3:** [org.openhab.binding.traccar-2.0.0-beta.1.jar](https://github.com/Prinsessen/openhab-traccar-binding/releases/download/v2.0.0-beta.1/org.openhab.binding.traccar-2.0.0-beta.1.jar) (beta)
+- **For openHAB 5.3:** [2.0.0-beta.1](https://github.com/Prinsessen/openhab-traccar-binding/releases/tag/v2.0.0-beta.1) (beta)
 - **Source code:** [github.com/Prinsessen/openhab-traccar-binding](https://github.com/Prinsessen/openhab-traccar-binding)
 - **Worked examples:** [EXAMPLES.md](https://github.com/Prinsessen/openhab-traccar-binding/blob/main/EXAMPLES.md) — geofencing, presence, speed, battery, multi-vehicle, and finding out what a new device sends
 - **Full documentation:** [README.md](https://github.com/Prinsessen/openhab-traccar-binding/blob/main/README.md)
